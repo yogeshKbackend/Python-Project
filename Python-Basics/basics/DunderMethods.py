@@ -40,3 +40,6 @@ print(repr(person1))  # Uses __repr__
 print(len(person1))  # Uses __len__
 print(person1 == person2)  # Uses __eq__
 print(person1 < person2)  # Uses __lt__
+
+
+
